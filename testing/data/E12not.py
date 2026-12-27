@@ -659,3 +659,9 @@ def f1():
          open('/path/to/some/file/being/written', 'w') as file_2, \
          open('just-making-sure-more-continuations-also-work'):
         file_2.write(file_1.read())
+#: Okay
+dct = {
+    'key':  # note
+        foo() if condition
+        else bar()
+}
